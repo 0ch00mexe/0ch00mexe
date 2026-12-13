@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="0ch00mexe">
+  <defs>
+    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#000000" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <!-- Matte light surface -->
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="12" fill="#F7F7F8" stroke="#D8DADF" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="258" rx="11" fill="url(#dots-light)"/>
+
+  <!-- Top status bar -->
+  <line x1="0.5" y1="44" x2="1199.5" y2="44" stroke="#E2E4E8" stroke-width="1"/>
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" fill="#686C74">
+    <circle cx="28" cy="22" r="3.5" fill="#131416" fill-opacity="0.85"/>
+    <circle cx="43" cy="22" r="3.5" fill="#131416" fill-opacity="0.24"/>
+    <circle cx="58" cy="22" r="3.5" fill="#131416" fill-opacity="0.12"/>
+    <text x="82" y="26" letter-spacing="1.2">~/0ch00mexe</text>
+    <text x="1156" y="26" text-anchor="end" letter-spacing="1.6">LOCAL-FIRST  /  MINIMAL  /  NOISE-FREE</text>
+  </g>
+
+  <!-- Minimal geometric wireframe on the right -->
+  <g transform="translate(1035, 152)" fill="none" stroke="#131416">
+    <rect x="-64" y="-64" width="128" height="128" stroke-opacity="0.14" stroke-width="1"/>
+    <rect x="-42" y="-42" width="84" height="84" stroke-opacity="0.26" stroke-width="1" transform="rotate(45)"/>
+    <line x1="-88" y1="0" x2="88" y2="0" stroke-opacity="0.10" stroke-width="1"/>
+    <line x1="0" y1="-82" x2="0" y2="82" stroke-opacity="0.10" stroke-width="1"/>
+    <rect x="-5" y="-5" width="10" height="10" fill="#131416" stroke="none"/>
+  </g>
+
+  <!-- Main handle + block cursor -->
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace">
+    <text x="56" y="140" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#131416">0ch00mexe<tspan dx="4" fill-opacity="0.85">_</tspan></text>
+
+    <!-- Command prompt tagline -->
+    <text x="58" y="186" font-size="16" fill="#4E525A">
+      <tspan fill="#131416">$</tspan> автономные утилиты без облаков, трекинга и лишнего шума
+    </text>
+
+    <!-- Bottom technical metadata -->
+    <text x="58" y="226" font-size="11.5" letter-spacing="1.8" fill="#767A82">
+      0x00  ·  PYTHON  ·  TYPESCRIPT  ·  ARCH LINUX
+    </text>
+  </g>
+</svg>
